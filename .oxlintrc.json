@@ -1,0 +1,9 @@
+{
+  "plugins": ["typescript", "oxc", "react"],
+  "categories": { "correctness": "error" },
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/only-export-components": ["warn", { "allowConstantExport": true }]
+  },
+  "ignorePatterns": ["**/dist/**", "**/generated/**", "**/coverage/**"]
+}

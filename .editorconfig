@@ -1,0 +1,29 @@
+# Root EditorConfig file.
+# Prevents editors from inheriting configuration from parent directories.
+root = true
+
+# General formatting conventions applied to all files.
+[*]
+
+# Use UTF-8 character encoding.
+charset = utf-8
+
+# Use Line Feed (\n) line endings for consistent cross-platform development.
+end_of_line = lf
+
+# Use spaces instead of tabs for indentation.
+indent_style = space
+
+# Use two spaces per indentation level (common JavaScript/TypeScript convention).
+indent_size = 2
+
+# Ensure every file ends with a newline character.
+insert_final_newline = true
+
+# Remove unnecessary whitespace at the end of lines.
+trim_trailing_whitespace = true
+
+# Markdown exception:
+# Trailing spaces can represent intentional line breaks in Markdown.
+[*.md]
+trim_trailing_whitespace = false

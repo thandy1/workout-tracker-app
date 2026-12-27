@@ -1,0 +1,16 @@
+# License
+
+Copyright (c) 2026 YOUR NAME. All rights reserved.
+
+This software and its source code are proprietary. No permission is granted to
+use, copy, modify, merge, publish, distribute, sublicense, or sell copies of
+this software, in whole or in part, without prior written permission from the
+copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF
+OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Not legal advice. If you make the GitHub repo public, GitHub's terms still let others view and fork it on GitHub, but not reuse it elsewhere. If you want zero visibility, make the repo private.
