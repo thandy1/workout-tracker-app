@@ -2,7 +2,7 @@
 
 ## Project
 
-Workout tracker monorepo (npm workspaces): `apps/api` (Express, TypeScript, Prisma 8)
+Workout tracker monorepo (npm workspaces): `apps/api` (Express, TypeScript, Drizzle)
 and `apps/web` (React, TypeScript, Vite). PostgreSQL.
 
 ## Rules
@@ -10,7 +10,7 @@ and `apps/web` (React, TypeScript, Vite). PostgreSQL.
 - Work in small chunks. Explain the plan before editing.
 - Make targeted changes. Ask before adding dependencies.
 - API layers: router → controller → service → repository. Business logic lives in services.
-- Prisma 8 differs from 7. Check the current docs or installed skills first.
+- Check the current docs or skills first before working.
 - Include tests with behavior changes.
 - Before finishing, run `npm run lint` and `npm run format:check`.
 - Never hand-edit generated files.
@@ -18,5 +18,5 @@ and `apps/web` (React, TypeScript, Vite). PostgreSQL.
 
 ## Git
 
-- Branches: `type/issue-number-short-name`
+- Branches: `type/short-name`
 - Commits: Conventional Commits. Add a scope only when a change is specific to one app or area.
