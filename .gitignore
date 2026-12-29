@@ -4,7 +4,7 @@ dist/
 build/
 coverage/
 .env
-.env.*
+.env.test
 !.env.example
 *.log
 .DS_Store
