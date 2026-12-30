@@ -1,0 +1,22 @@
+services:
+  # LOCAL DEVELOPMENT DATABASE
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: workout
+      POSTGRES_PASSWORD: workout
+      POSTGRES_DB: workout_tracker_db
+    ports:
+      # Reachable from your machine only, other devices on your network cannot connect directly to this published port.
+      - '127.0.0.1:5432:5432'
+    volumes:
+      # Postgres 18 images expect the volume here, not in /data
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U workout -d workout_tracker_db']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pgdata:
