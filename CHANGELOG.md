@@ -12,4 +12,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Initial project skeleton and tooling.
 - Docker compose that starts the Database.
 - Drizzle schema and migration setup.
-- 
+-

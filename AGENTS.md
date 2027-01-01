@@ -15,6 +15,7 @@ and `apps/web` (React, TypeScript, Vite). PostgreSQL.
 - Before finishing, run `npm run lint` and `npm run format:check`.
 - Never hand-edit generated files.
 - Never commit secrets or `.env` files.
+- Database names: plural snake_case tables and snake_case columns.
 
 ## Git
 
